@@ -1,0 +1,157 @@
+# ==========================================
+# Local environment / credentials
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# Local database config backups
+app/config/database.local.php
+app/config/database.backup.php
+app/config/*backup*.php
+app/config/*.bak
+
+
+# ==========================================
+# Database files / SQL dumps
+# ==========================================
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+database/*.sql
+backups/
+backup/
+db_backups/
+
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/
+error_log
+php_errorlog
+
+
+# ==========================================
+# Cache / temporary files
+# ==========================================
+cache/
+tmp/
+temp/
+*.tmp
+*.temp
+*.cache
+
+
+# ==========================================
+# Backup / duplicate files
+# ==========================================
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+*.swp
+*.swo
+*~
+copy/
+copies/
+old/
+_old/
+backup-*/
+*_backup/
+*_BACKUP/
+
+
+# ==========================================
+# Uploaded files
+# Ignore this if your system allows users to upload files
+# ==========================================
+uploads/
+public/uploads/
+storage/
+public/storage/
+
+
+# ==========================================
+# Composer dependencies
+# Only useful if you use Composer later
+# ==========================================
+vendor/
+
+
+# ==========================================
+# Node / Tailwind build files
+# Only useful if you install Tailwind locally later
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+
+# ==========================================
+# IDE / editor files
+# ==========================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+
+# ==========================================
+# Operating system files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+
+# ==========================================
+# XAMPP / local server files
+# ==========================================
+.htaccess_backup
+xampp_error.log
+
+
+# ==========================================
+# Test / sample personal data
+# ==========================================
+test-data/
+sample-private-data/
+real-data/
+
+
+# ==========================================
+# Archives
+# ==========================================
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+
+# ==========================================
+# Screenshots / temporary images
+# Remove this section if you want screenshots in README
+# ==========================================
+screenshots-temp/
+*.psd
+*.ai
+
+
+# ==========================================
+# Keep important placeholder files
+# ==========================================
+!.gitkeep
+!README.md
+!app/config/database.example.php
